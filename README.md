@@ -2,6 +2,10 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1a2e,100:16213e&height=200&section=header&text=Abraham%20J&fontSize=60&fontColor=58a6ff&animation=fadeIn&fontAlignY=38&desc=Agentic%20AI%20Developer%20%7C%20Full-Stack%20Engineer&descAlignY=58&descColor=8b949e" />
 
+<a href="https://github.com/AbrahamJoe">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Agentic+AI+Developer;Full-Stack+Engineer;LLM+Systems+Builder;Multi-Agent+Architect;Python+Developer" alt="Typing SVG" />
+</a>
+
 </div>
 
 ---
